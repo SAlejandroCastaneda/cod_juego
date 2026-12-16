@@ -1,0 +1,77 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/estilos.uss?fileID=7433441132597879392&amp;guid=5c10691379cf71d419399739d15a3987&amp;type=3#estilos" />
+    <ui:VisualElement name="HUD" class="hud-root">
+        <ui:VisualElement class="orders-panel">
+            <ui:VisualElement class="orders-heading">
+                <ui:Label text="PEDIDOS" class="section-title" />
+            </ui:VisualElement>
+            <ui:VisualElement class="order-list">
+                <ui:VisualElement name="Pedido1" class="order-card" />
+                <ui:VisualElement name="Pedido2" class="order-card" />
+                <ui:VisualElement name="Pedido3" class="order-card" />
+                <ui:VisualElement name="Pedido4" class="order-card" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="money-panel">
+            <ui:Label text="CAJA" class="money-caption" />
+            <ui:VisualElement class="money-row">
+                <ui:Image source="project://database/Assets/UI%20Toolkit/f3553e08-35c4-48a0-92f2-00ebd53e6472-removebg-preview.png?fileID=2800000&amp;guid=1c4dda9eced0beb44bee7311d751a0aa&amp;type=3#f3553e08-35c4-48a0-92f2-00ebd53e6472-removebg-preview" class="money-icon" />
+                <ui:Label text="0" name="Dinero" class="money-value" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="PromptInteraccion" class="interaction-prompt" style="display: none;">
+        <ui:Label name="TextoInteraccion" text="E - Interactuar" class="interaction-prompt-text" />
+    </ui:VisualElement>
+    <ui:VisualElement name="GuiaArmado" class="assembly-overlay" style="display: none;">
+        <ui:VisualElement class="assembly-panel">
+            <ui:Label text="ARMA TU HAMBURGUESA" class="assembly-title" />
+            <ui:Label text="Flechas para agregar ingredientes" class="assembly-subtitle" />
+            <ui:VisualElement class="assembly-grid">
+                <ui:VisualElement class="assembly-card bread-card">
+                    <ui:Label text="↑" class="assembly-arrow" />
+                    <ui:Label text="PAN" class="assembly-ingredient" />
+                    <ui:Label text="Base primero; repite para cerrar" class="assembly-detail" />
+                </ui:VisualElement>
+                <ui:VisualElement class="assembly-card meat-card">
+                    <ui:Label text="↓" class="assembly-arrow" />
+                    <ui:Label text="CARNE" class="assembly-ingredient" />
+                    <ui:Label text="Rojo" class="assembly-detail" />
+                </ui:VisualElement>
+                <ui:VisualElement class="assembly-card lettuce-card">
+                    <ui:Label text="←" class="assembly-arrow" />
+                    <ui:Label text="LECHUGA" class="assembly-ingredient" />
+                    <ui:Label text="Verde" class="assembly-detail" />
+                </ui:VisualElement>
+                <ui:VisualElement class="assembly-card tomato-card">
+                    <ui:Label text="→" class="assembly-arrow" />
+                    <ui:Label text="JITOMATE" class="assembly-ingredient" />
+                    <ui:Label text="Rojo" class="assembly-detail" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:Label text="ESC - Cancelar armado" class="assembly-footer" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="GuiaTabla" class="assembly-overlay" style="display: none;">
+        <ui:VisualElement class="assembly-panel">
+            <ui:Label text="TABLA DE INGREDIENTES" class="assembly-title" />
+            <ui:Label text="Elige qué preparar" class="assembly-subtitle" />
+            <ui:VisualElement class="assembly-grid">
+                <ui:VisualElement class="assembly-card lettuce-card">
+                    <ui:Label text="Z" class="assembly-arrow" />
+                    <ui:Label text="LECHUGA" class="assembly-ingredient" />
+                    <ui:Label text="Verde" class="assembly-detail" />
+                </ui:VisualElement>
+                <ui:VisualElement class="assembly-card tomato-card">
+                    <ui:Label text="X" class="assembly-arrow" />
+                    <ui:Label text="JITOMATE" class="assembly-ingredient" />
+                    <ui:Label text="Rojo" class="assembly-detail" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:Label text="E - Cortar/enviar | R - Devolver" class="assembly-footer" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="AvisoJuego" class="game-warning" style="display: none;">
+        <ui:Label name="TextoAvisoJuego" text="" class="game-warning-text" />
+    </ui:VisualElement>
+</ui:UXML>

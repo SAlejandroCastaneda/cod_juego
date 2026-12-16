@@ -1,0 +1,111 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/estilos.uss?fileID=7433441132597879392&amp;guid=5c10691379cf71d419399739d15a3987&amp;type=3#estilos" />
+    <ui:VisualElement name="MenuPrincipal" class="main-menu-root" style="background-image: url(&quot;project://database/Assets/surf%20da2.png?fileID=2800000&amp;guid=e3011d59bd44c2f49b3f99aef350f7ce&amp;type=3#surf da2&quot;);">
+        <ui:VisualElement class="main-menu-shade" />
+        <ui:VisualElement class="main-menu-content">
+            <ui:VisualElement class="menu-brand-panel">
+                <ui:VisualElement class="menu-logo-frame">
+                    <ui:VisualElement class="menu-logo" style="background-image: url(&quot;project://database/Assets/Todo/Interfaz/logo_menu.png?fileID=2800000&amp;guid=d6b00e821c72453dbdf8211054d43053&amp;type=3#logo_menu&quot;);" />
+                </ui:VisualElement>
+                <ui:Label text="UNA COCINA, MUCHOS PEDIDOS Y UNA NOCHE QUE SOBREVIVIR." class="menu-tagline" />
+            </ui:VisualElement>
+            <ui:VisualElement class="menu-actions-panel">
+                    <ui:Label text="MENÚ PRINCIPAL" class="menu-actions-title" />
+                <ui:Label text="Prepara, sirve y mantén el restaurante en marcha." class="menu-actions-subtitle" />
+                <ui:Button text="NUEVA PARTIDA" name="Nuevo_juegoboton" class="menu-button menu-button-primary" />
+                <ui:Button text="CONTINUAR" name="Continuarboton" class="menu-button" />
+                <ui:Label text="No hay partidas guardadas todavía." class="menu-save-note" />
+                <ui:Button text="CONTROLES" name="Controlesboton" class="menu-button" />
+                <ui:Button text="AJUSTES" name="Ajustesboton" class="menu-button" />
+                <ui:Button text="SALIR" name="Salirboton" class="menu-button menu-button-exit" />
+                <ui:Label text="El Sazón Maldito de Voodoo Man" class="menu-footer" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="ControlesPanel" class="controls-overlay" style="display: none;">
+            <ui:VisualElement class="controls-card">
+                <ui:VisualElement class="controls-heading">
+                    <ui:VisualElement>
+                        <ui:Label text="CONTROLES" class="controls-title" />
+                        <ui:Label text="Teclas principales del restaurante" class="controls-subtitle" />
+                    </ui:VisualElement>
+                    <ui:Button text="CERRAR" name="ControlesCerrar" class="menu-button controls-close-button" />
+                </ui:VisualElement>
+                <ui:VisualElement class="controls-body">
+                    <ui:VisualElement class="keyboard-board">
+                        <ui:Label text="TECLADO" class="keyboard-caption" />
+                        <ui:VisualElement class="keyboard-row">
+                            <ui:Label text="1" class="keyboard-key stove-key" />
+                            <ui:Label text="2" class="keyboard-key stove-key" />
+                            <ui:Label text="3" class="keyboard-key stove-key" />
+                            <ui:Label text="4" class="keyboard-key stove-key" />
+                            <ui:Label text="Q" class="keyboard-key stove-key" />
+                            <ui:Label text="E" class="keyboard-key interact-key" />
+                            <ui:Label text="R" class="keyboard-key table-key" />
+                            <ui:Label text="T" class="keyboard-key wash-key" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="keyboard-clusters">
+                            <ui:VisualElement class="keyboard-cluster">
+                                <ui:Label text="MOVERSE" class="keyboard-group-caption" />
+                                <ui:VisualElement class="keyboard-row keyboard-row-centered">
+                                    <ui:Label text="W" class="keyboard-key move-key" />
+                                </ui:VisualElement>
+                                <ui:VisualElement class="keyboard-row">
+                                    <ui:Label text="A" class="keyboard-key move-key" />
+                                    <ui:Label text="S" class="keyboard-key move-key" />
+                                    <ui:Label text="D" class="keyboard-key move-key" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="keyboard-cluster">
+                                <ui:Label text="ARMAR" class="keyboard-group-caption" />
+                                <ui:VisualElement class="keyboard-row keyboard-row-centered">
+                                    <ui:Label text="↑" class="keyboard-key assembly-key" />
+                                </ui:VisualElement>
+                                <ui:VisualElement class="keyboard-row">
+                                    <ui:Label text="←" class="keyboard-key assembly-key" />
+                                    <ui:Label text="↓" class="keyboard-key assembly-key" />
+                                    <ui:Label text="→" class="keyboard-key assembly-key" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="keyboard-row">
+                            <ui:Label text="Z" class="keyboard-key table-key" />
+                            <ui:Label text="X" class="keyboard-key table-key" />
+                            <ui:Label text="ESC" class="keyboard-key assembly-key" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="controls-legend">
+                        <ui:VisualElement class="controls-legend-row">
+                            <ui:Label text="WASD" class="legend-key" />
+                            <ui:Label text="Mover al jugador" class="legend-text" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="controls-legend-row">
+                            <ui:Label text="RATÓN" class="legend-key" />
+                            <ui:Label text="Mirar alrededor" class="legend-text" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="controls-legend-row">
+                            <ui:Label text="E" class="legend-key" />
+                            <ui:Label text="Interactuar; lavar, cortar y enviar" class="legend-text" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="controls-legend-row">
+                            <ui:Label text="1–4 / Q" class="legend-key" />
+                            <ui:Label text="Estufa: quemadores y sartén" class="legend-text" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="controls-legend-row">
+                            <ui:Label text="R / T" class="legend-key" />
+                            <ui:Label text="Llenar las tinas del lavadero" class="legend-text" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="controls-legend-row">
+                            <ui:Label text="Z / X" class="legend-key" />
+                            <ui:Label text="Tabla: lechuga / jitomate" class="legend-text" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="controls-legend-row">
+                            <ui:Label text="FLECHAS" class="legend-key" />
+                            <ui:Label text="Agregar ingredientes al armar" class="legend-text" />
+                        </ui:VisualElement>
+                        <ui:Label text="ESC cancela el armado o cierra este panel." class="controls-footnote" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
